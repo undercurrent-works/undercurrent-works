@@ -30,4 +30,4 @@ You trade from your own wallet, admin changes need two of three hardware wallets
 
 Found a bug in the BlockDAG apps? **[ReefGuard](https://reefdex.fyi/reefguard/)** pays for confirmed reports.
 
-**Everything in one place:** [undercurrent-works.pages.dev](https://undercurrent-works.pages.dev) · **Contact:** hello@chordotc.com · [@undercurrent107](https://x.com/undercurrent107)
+**Everything in one place:** [studio.reefdex.fyi](https://studio.reefdex.fyi) · **Contact:** hello@chordotc.com · [@undercurrent107](https://x.com/undercurrent107)
